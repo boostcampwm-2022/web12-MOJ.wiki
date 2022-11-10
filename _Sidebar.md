@@ -1,4 +1,5 @@
-# 🧩 민트초코
+# MOJ
+## 🧩 민트초코
 - [👨‍👩‍👧‍👦 우리팀 소개](https://github.com/boostcampwm-2022/web12-MOJ/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-%EC%9A%B0%EB%A6%AC%ED%8C%80-%EC%86%8C%EA%B0%9C)
 - [👊 팀 그라운드룰](https://github.com/boostcampwm-2022/web12-MOJ/wiki/%F0%9F%91%8A-%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [💻 코딩 컨벤션](https://github.com/boostcampwm-2022/web12-MOJ/wiki/%F0%9F%92%BB-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
