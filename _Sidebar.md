@@ -3,7 +3,7 @@
 - [👊 팀 그라운드룰](https://github.com/boostcampwm-2022/web12-MOJ/wiki/%F0%9F%91%8A-%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [💻 코딩 컨벤션](https://github.com/boostcampwm-2022/web12-MOJ/wiki/%F0%9F%92%BB-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-## 데일리 스크럼
+## 🍀 데일리 스크럼
 - [week1]()
 - [week2]()
 - [week3]()
@@ -11,7 +11,7 @@
 - [week5]()
 - [week6]()
 
-## 기획
+## 📃 기획
 - [와이어프레임](https://www.figma.com/file/UNN7pwjnzx3o5MRo3UslxQ/MOJ?node-id=0%3A1)
 - [기능명세서](https://www.figma.com/file/UNN7pwjnzx3o5MRo3UslxQ/MOJ?node-id=80%3A317)
 - [ERD](https://github.com/boostcampwm-2022/web12-MOJ/wiki/ERD)
