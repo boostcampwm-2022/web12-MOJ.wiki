@@ -16,3 +16,7 @@
 - [와이어프레임](https://www.figma.com/file/UNN7pwjnzx3o5MRo3UslxQ/MOJ?node-id=0%3A1)
 - [기능명세서](https://www.figma.com/file/UNN7pwjnzx3o5MRo3UslxQ/MOJ?node-id=80%3A317)
 - [ERD](https://github.com/boostcampwm-2022/web12-MOJ/wiki/ERD)
+
+
+## 주간 스프린트 계획
+- [week1]()
