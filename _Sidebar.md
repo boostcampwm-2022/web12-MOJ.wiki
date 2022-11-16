@@ -4,19 +4,53 @@
 - [👊 팀 그라운드룰](https://github.com/boostcampwm-2022/web12-MOJ/wiki/%F0%9F%91%8A-%ED%8C%80-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - [💻 코딩 컨벤션](https://github.com/boostcampwm-2022/web12-MOJ/wiki/%F0%9F%92%BB-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [🏓 프로젝트 관리](https://github.com/boostcampwm-2022/web12-MOJ/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A6%AC)
-## 🍀 데일리 스크럼
-- [week1]()
-- [week2]()
-- [week3]()
-- [week4]()
-- [week5]()
-- [week6]()
 
 ## 📃 기획
 - [와이어프레임](https://www.figma.com/file/UNN7pwjnzx3o5MRo3UslxQ/MOJ?node-id=0%3A1)
 - [기능명세서](https://www.figma.com/file/UNN7pwjnzx3o5MRo3UslxQ/MOJ?node-id=80%3A317)
 - [ERD](https://github.com/boostcampwm-2022/web12-MOJ/wiki/ERD)
+- [Backlog](https://docs.google.com/spreadsheets/d/11bRaSZ7PQt1aTlaAW_gD-H4bOjXVOElZMWlTw1GQCDI/edit#gid=669078044)
 
+<details>
+<summary><h2>📌 Trouble Shooting</h2></summary>
+</details>
 
-## 주간 스프린트 계획
+<details>
+<summary><h2>🏃🏻‍♂️ 주간 스프린트 계획</h2></summary>
+
 - [week2](https://github.com/boostcampwm-2022/web12-MOJ/wiki/2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+- [week3]()
+- [week4]()
+- [week5]()
+- [week6]()
+</details>
+
+<details>
+<summary><h2>🍀 데일리 스크럼</h2></summary>
+
+- [week2]()
+- [week3]()
+- [week4]()
+- [week5]()
+- [week6]()
+</details>
+
+<details>
+<summary><h2>👨‍👩‍👧‍👦 팀회고</h2></summary>
+
+- [week2]()
+- [week3]()
+- [week4]()
+- [week5]()
+- [week6]()
+</details>
+
+<details>
+<summary><h2>👍 개인 회고</h2></summary>
+
+- [week2]()
+- [week3]()
+- [week4]()
+- [week5]()
+- [week6]()
+</details>
