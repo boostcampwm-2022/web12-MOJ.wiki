@@ -10,6 +10,7 @@
 - [기능명세서](https://www.figma.com/file/UNN7pwjnzx3o5MRo3UslxQ/MOJ?node-id=80%3A317)
 - [ERD](https://github.com/boostcampwm-2022/web12-MOJ/wiki/ERD)
 - [Backlog](https://docs.google.com/spreadsheets/d/11bRaSZ7PQt1aTlaAW_gD-H4bOjXVOElZMWlTw1GQCDI/edit#gid=669078044)
+- 아키텍처
 
 <details>
 <summary><h2>📌 Trouble Shooting</h2></summary>
