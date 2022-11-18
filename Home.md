@@ -7,6 +7,7 @@
 **누구나 알고리즘 문제를 출제하고, 풀 수 있는 MOJ!**
 
 ## 📍 프로젝트 미리보기
+* [배포링크](http://115.85.180.240/)
 
 ## 📍 팀원
 J176 장효석([hyoseok0604](https://github.com/hyoseok0604))        |  J138 이민규([dolphinlmg](https://github.com/dolphinlmg))        |  J075 박민희([Minhee331](https://github.com/Minhee331))          |  J067 노효주 ([joo-prog](https://github.com/joo-prog))
