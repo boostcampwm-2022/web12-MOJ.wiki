@@ -74,6 +74,6 @@
 <summary><h2>👨🏻‍🏫 발표 자료</h2></summary>
 
 - [2주차 데모](https://github.com/boostcampwm-2022/web12-MOJ/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8)
-- [2주차 기술 공유]()
+- [2주차 기술 공유](https://github.com/boostcampwm-2022/web12-MOJ/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
 
 </details>
