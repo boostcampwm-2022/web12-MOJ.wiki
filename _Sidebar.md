@@ -32,7 +32,7 @@
 <details>
 <summary><h2>▶️ 진행 상황</h2></summary>
 
-- [week1]()
+- [week1](https://github.com/boostcampwm-2022/web12-MOJ/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9)
 - [week2](https://github.com/boostcampwm-2022/web12-MOJ/wiki/2%EC%A3%BC%EC%B0%A8-%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9)
 - week3
 - week4
