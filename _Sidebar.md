@@ -41,7 +41,7 @@
 <details>
 <summary><h2>👨‍👩‍👧‍👦 팀회고</h2></summary>
 
-- week2
+- [week2](https://github.com/boostcampwm-2022/web12-MOJ/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6--2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
 - week3
 - week4
 - week5
