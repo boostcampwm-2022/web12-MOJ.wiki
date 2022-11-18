@@ -13,24 +13,14 @@
 - 아키텍처
 - [API 문서](https://dull-smelt-df1.notion.site/API-d021122fef444ca29c93bcb5f3fb0836)
 
-<details>
-<summary><h2>📌 Trouble Shooting</h2></summary>
-
-- [Github Action으로 build시 node버전 오류]()
-</details>
-
-<details>
-<summary><h2>🏃🏻‍♂️ 주간 스프린트 계획</h2></summary>
-
-- [week2](https://github.com/boostcampwm-2022/web12-MOJ/wiki/2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+## 🍀 데일리 스크럼
+- [week2](https://dull-smelt-df1.notion.site/2-1396698230924d83a298471178f0d9e5)
 - week3
 - week4
 - week5
 - week6
-</details>
 
-<details>
-<summary><h2>▶️ 진행 상황</h2></summary>
+## ▶️ 진행 상황
 
 - [week1](https://dull-smelt-df1.notion.site/week-1-8aa699c2c93c4b73bf42ff01e01ff72f)
 - [week2](https://dull-smelt-df1.notion.site/week2-57572704c73d4b6c852da2f4f7efc207)
@@ -38,12 +28,15 @@
 - week4
 - week5
 - week6
-</details>
+
+## 📌 Trouble Shooting
+
+- [Github Action으로 build시 node버전 오류]()
 
 <details>
-<summary><h2>🍀 데일리 스크럼</h2></summary>
+<summary><h2>🏃🏻‍♂️ 주간 스프린트 계획</h2></summary>
 
-- [week2](https://dull-smelt-df1.notion.site/2-1396698230924d83a298471178f0d9e5)
+- [week2](https://github.com/boostcampwm-2022/web12-MOJ/wiki/2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - week3
 - week4
 - week5
