@@ -11,7 +11,7 @@
 - [ERD](https://github.com/boostcampwm-2022/web12-MOJ/wiki/ERD)
 - [Backlog](https://docs.google.com/spreadsheets/d/11bRaSZ7PQt1aTlaAW_gD-H4bOjXVOElZMWlTw1GQCDI/edit#gid=669078044)
 - 아키텍처
-- [API 문서]()
+- [API 문서](https://dull-smelt-df1.notion.site/API-d021122fef444ca29c93bcb5f3fb0836)
 
 <details>
 <summary><h2>📌 Trouble Shooting</h2></summary>
@@ -32,8 +32,8 @@
 <details>
 <summary><h2>▶️ 진행 상황</h2></summary>
 
-- [week1](https://github.com/boostcampwm-2022/web12-MOJ/wiki/1%EC%A3%BC%EC%B0%A8-%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9)
-- [week2](https://github.com/boostcampwm-2022/web12-MOJ/wiki/2%EC%A3%BC%EC%B0%A8-%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9)
+- [week1](https://dull-smelt-df1.notion.site/week-1-8aa699c2c93c4b73bf42ff01e01ff72f)
+- [week2](https://dull-smelt-df1.notion.site/week2-57572704c73d4b6c852da2f4f7efc207)
 - week3
 - week4
 - week5
@@ -43,7 +43,7 @@
 <details>
 <summary><h2>🍀 데일리 스크럼</h2></summary>
 
-- week2
+- [week2](https://dull-smelt-df1.notion.site/2-1396698230924d83a298471178f0d9e5)
 - week3
 - week4
 - week5
@@ -73,7 +73,8 @@
 <details>
 <summary><h2>👨🏻‍🏫 발표 자료</h2></summary>
 
-- [2주차 데모](https://github.com/boostcampwm-2022/web12-MOJ/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8)
-- [2주차 기술 공유](https://github.com/boostcampwm-2022/web12-MOJ/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0)
+- [1주차 기획공유](https://dull-smelt-df1.notion.site/1-dcb72cc2b1144839b22a672425f86633)
+- [2주차 데모](https://dull-smelt-df1.notion.site/2-110dc87f5c384cb6adb7eb32afef2915)
+- [2주차 기술 공유](https://dull-smelt-df1.notion.site/2-83d3aab312e3457ea61ce72660e0f515)
 
 </details>
