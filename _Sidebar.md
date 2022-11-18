@@ -69,3 +69,11 @@
 - week5
 - week6
 </details>
+
+<details>
+<summary><h2>👨🏻‍🏫 발표 자료</h2></summary>
+
+- [2주차 데모]()
+- [2주차 기술 공유]()
+
+</details>
