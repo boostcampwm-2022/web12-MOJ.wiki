@@ -32,6 +32,7 @@
 ## 📌 Trouble Shooting
 
 - [Github Action으로 build시 node버전 오류]()
+- [Git Squash의 위험성]()
 
 <details>
 <summary><h2>🏃🏻‍♂️ 주간 스프린트 계획</h2></summary>
