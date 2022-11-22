@@ -31,7 +31,7 @@
 
 ## 🚀 Trouble Shooting
 
-- [Github Action으로 build시 node버전 오류]()
+- [Github Action으로 build시 node버전 오류](https://dull-smelt-df1.notion.site/with-nvm-9637bb10100c4e998d2025da7ae9d366)
 - [Git Squash 잘 알고 쓰자](https://www.notion.so/Git-Squash-c031e19980db497187c395bed8c99db0)
 
 <details>
