@@ -10,7 +10,7 @@
 - [기능명세서](https://www.figma.com/file/UNN7pwjnzx3o5MRo3UslxQ/MOJ?node-id=80%3A317)
 - [ERD](https://github.com/boostcampwm-2022/web12-MOJ/wiki/ERD)
 - [Backlog](https://docs.google.com/spreadsheets/d/11bRaSZ7PQt1aTlaAW_gD-H4bOjXVOElZMWlTw1GQCDI/edit#gid=669078044)
-- 아키텍처
+- [기술스택](https://github.com/boostcampwm-2022/web12-MOJ/wiki/%E2%9A%92%EF%B8%8F-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 - [API 문서](https://dull-smelt-df1.notion.site/API-d021122fef444ca29c93bcb5f3fb0836)
 
 ## 🍀 데일리 스크럼
