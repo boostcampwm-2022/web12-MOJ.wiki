@@ -10,6 +10,8 @@
 * [배포링크](http://115.85.180.240/)
 
 ## 📍 기술 스택
+![moj기술스택](https://user-images.githubusercontent.com/26318372/203278223-a8a27733-8fa8-4b22-930f-324c7259a514.png)
+
 
 ## 📍 팀원
 J176 장효석([hyoseok0604](https://github.com/hyoseok0604))        |  J138 이민규([dolphinlmg](https://github.com/dolphinlmg))        |  J075 박민희([Minhee331](https://github.com/Minhee331))          |  J067 노효주 ([joo-prog](https://github.com/joo-prog))
