@@ -15,7 +15,7 @@
 
 ## 🍀 데일리 스크럼
 - [week2](https://dull-smelt-df1.notion.site/2-1396698230924d83a298471178f0d9e5)
-- week3
+- [week3](https://dull-smelt-df1.notion.site/3-41db8e3f85734b8885de0d5320d37ff2)
 - week4
 - week5
 - week6
@@ -24,15 +24,17 @@
 
 - [week1](https://dull-smelt-df1.notion.site/week-1-8aa699c2c93c4b73bf42ff01e01ff72f)
 - [week2](https://dull-smelt-df1.notion.site/week2-57572704c73d4b6c852da2f4f7efc207)
-- week3
+- [week3](https://dull-smelt-df1.notion.site/week3-849413e6d98c4fafad96abbb21f6fdf3)
 - week4
 - week5
 - week6
 
-## 🚀 Trouble Shooting
-
+## 🚀 공부 기록
+- [Next 라우터와 Next API Routes](https://dull-smelt-df1.notion.site/Next-Next-API-Routes-83d3aab312e3457ea61ce72660e0f515)
 - [Github Action으로 build시 node버전 오류](https://dull-smelt-df1.notion.site/with-nvm-9637bb10100c4e998d2025da7ae9d366)
 - [Git Squash 잘 알고 쓰자](https://www.notion.so/Git-Squash-c031e19980db497187c395bed8c99db0)
+- [우리의 Transaction 적용기](https://dull-smelt-df1.notion.site/DB-Transaction-5e99160664994b8bb635ec35b660a487)
+- [Soft Delete, Hard Delete 알고 쓰자](https://dull-smelt-df1.notion.site/Soft-Delete-vs-Hard-Delete-aa16668a2b1c4bd895798cf00a9f7a19)
 
 <details>
 <summary><h2>🏃🏻‍♂️ 주간 스프린트 계획</h2></summary>
@@ -47,18 +49,8 @@
 <details>
 <summary><h2>👨‍👩‍👧‍👦 팀회고</h2></summary>
 
-- [week2](https://github.com/boostcampwm-2022/web12-MOJ/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6--2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)
-- week3
-- week4
-- week5
-- week6
-</details>
-
-<details>
-<summary><h2>👍 개인 회고</h2></summary>
-
-- week2
-- week3
+- [week2](https://dull-smelt-df1.notion.site/2-7c1d1454374d455e88cc71415e4ccd88)
+- [week3](https://dull-smelt-df1.notion.site/3-444b0670c23b4f6c98ea4fd8eae3eee7)
 - week4
 - week5
 - week6
@@ -69,6 +61,6 @@
 
 - [1주차 기획공유](https://dull-smelt-df1.notion.site/1-dcb72cc2b1144839b22a672425f86633)
 - [2주차 데모](https://dull-smelt-df1.notion.site/2-110dc87f5c384cb6adb7eb32afef2915)
-- [2주차 기술 공유](https://dull-smelt-df1.notion.site/2-83d3aab312e3457ea61ce72660e0f515)
+- [3주차 데모](https://dull-smelt-df1.notion.site/3-08098f50031e4f7b955a0c4811c71dc0)
 
 </details>
