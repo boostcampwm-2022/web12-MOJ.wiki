@@ -7,7 +7,7 @@
 **누구나 알고리즘 문제를 출제하고, 풀 수 있는 MOJ!**
 
 ## 📍 프로젝트 미리보기
-* [배포링크](http://115.85.180.240/)
+* [배포링크](http://mint-online-judge.ml/)
 
 ## 📍 기술 스택
 ![moj기술스택](https://user-images.githubusercontent.com/26318372/203278223-a8a27733-8fa8-4b22-930f-324c7259a514.png)
