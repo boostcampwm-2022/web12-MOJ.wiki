@@ -35,6 +35,8 @@
 - [Git Squash 잘 알고 쓰자](https://www.notion.so/Git-Squash-c031e19980db497187c395bed8c99db0)
 - [우리의 Transaction 적용기](https://dull-smelt-df1.notion.site/DB-Transaction-5e99160664994b8bb635ec35b660a487)
 - [Soft Delete, Hard Delete 알고 쓰자](https://dull-smelt-df1.notion.site/Soft-Delete-vs-Hard-Delete-aa16668a2b1c4bd895798cf00a9f7a19)
+- [MOJ의 HTTPS 적용기](https://dull-smelt-df1.notion.site/MOJ-HTTPS-512443d67d574e5788a4c379d0ac86d9)
+- [DB 성능 비교(PostgreSQL vs MySQL)](https://dull-smelt-df1.notion.site/PostgreSQL-vs-MySQL-e8737fe8f6154912be0fe804d47b75dc)
 
 <details>
 <summary><h2>🏃🏻‍♂️ 주간 스프린트 계획</h2></summary>
