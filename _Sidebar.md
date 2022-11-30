@@ -38,6 +38,8 @@
 - [MOJ의 HTTPS 적용기](https://dull-smelt-df1.notion.site/MOJ-HTTPS-512443d67d574e5788a4c379d0ac86d9)
 - [DB 성능 비교(PostgreSQL vs MySQL)](https://dull-smelt-df1.notion.site/PostgreSQL-vs-MySQL-e8737fe8f6154912be0fe804d47b75dc)
 - [스크롤 이슈 해결기](https://dull-smelt-df1.notion.site/94f50b8887be43de95fd49520cb163e8)
+- [Docker에 대해 자세히 알아보자!](https://dull-smelt-df1.notion.site/Docker-8e54bb4e69e24f9f903b08ce1a26ef31)
+- [Docker CPU 제한 걸어보기](https://dull-smelt-df1.notion.site/Docker-CPU-c3734579a0064c87a69cbd3826019e19)
 
 <details>
 <summary><h2>🏃🏻‍♂️ 주간 스프린트 계획</h2></summary>
