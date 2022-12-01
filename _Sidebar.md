@@ -16,7 +16,7 @@
 ## 🍀 데일리 스크럼
 - [week2](https://dull-smelt-df1.notion.site/2-1396698230924d83a298471178f0d9e5)
 - [week3](https://dull-smelt-df1.notion.site/3-41db8e3f85734b8885de0d5320d37ff2)
-- week4
+- [week4](https://dull-smelt-df1.notion.site/4-7b702c79c204479fa7f1149da4d0458a)
 - week5
 - week6
 
@@ -25,7 +25,7 @@
 - [week1](https://dull-smelt-df1.notion.site/week-1-8aa699c2c93c4b73bf42ff01e01ff72f)
 - [week2](https://dull-smelt-df1.notion.site/week2-57572704c73d4b6c852da2f4f7efc207)
 - [week3](https://dull-smelt-df1.notion.site/week3-849413e6d98c4fafad96abbb21f6fdf3)
-- week4
+- [week4](https://dull-smelt-df1.notion.site/week4-25fdeb48a79b4564b279965411427da2)
 - week5
 - week6
 
@@ -56,7 +56,7 @@
 
 - [week2](https://dull-smelt-df1.notion.site/2-7c1d1454374d455e88cc71415e4ccd88)
 - [week3](https://dull-smelt-df1.notion.site/3-444b0670c23b4f6c98ea4fd8eae3eee7)
-- week4
+- [week4](https://dull-smelt-df1.notion.site/4-20dbf76405b44c008c416bdcc8061e2e)
 - week5
 - week6
 </details>
@@ -64,8 +64,9 @@
 <details>
 <summary><h2>👨🏻‍🏫 발표 자료</h2></summary>
 
-- [1주차 기획공유](https://dull-smelt-df1.notion.site/1-dcb72cc2b1144839b22a672425f86633)
+- [1주차 기획](https://dull-smelt-df1.notion.site/1-dcb72cc2b1144839b22a672425f86633)
 - [2주차 데모](https://dull-smelt-df1.notion.site/2-110dc87f5c384cb6adb7eb32afef2915)
 - [3주차 데모](https://dull-smelt-df1.notion.site/3-08098f50031e4f7b955a0c4811c71dc0)
+- [4주차 데모](https://dull-smelt-df1.notion.site/4-a0a952a5bba54c9580dfaa108ba530de)
 
 </details>
