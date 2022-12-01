@@ -40,6 +40,7 @@
 - [스크롤 이슈 해결기](https://dull-smelt-df1.notion.site/94f50b8887be43de95fd49520cb163e8)
 - [Docker에 대해 자세히 알아보자!](https://dull-smelt-df1.notion.site/Docker-8e54bb4e69e24f9f903b08ce1a26ef31)
 - [Docker CPU 제한 걸어보기(feat. 채점프로그램)](https://dull-smelt-df1.notion.site/Docker-CPU-c3734579a0064c87a69cbd3826019e19)
+- [[채점서비스] PART1. API 통신으로 구현](https://dull-smelt-df1.notion.site/PART1-API-78473310aa9e46f98b2e705492e97b12)
 
 <details>
 <summary><h2>🏃🏻‍♂️ 주간 스프린트 계획</h2></summary>
