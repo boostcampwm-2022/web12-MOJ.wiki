@@ -7,9 +7,7 @@
 
 *그렇다면 **누구나 알고리즘 문제를 출제하고 풀 수 있는 MOJ**에서 그 기회를 잡아보세요!*
 
-## 📍 프로젝트 미리보기
-* [배포 사이트 바로 가기](https://www.mincho.life/)
-* [팀 노션 바로 가기](https://dull-smelt-df1.notion.site/Mintchoco-Online-Judge-e2a85b23094949ffa6ee5c1bf0cc326a)
+[배포 사이트](https://www.mincho.life/) | [팀 Notion](https://dull-smelt-df1.notion.site/Mintchoco-Online-Judge-e2a85b23094949ffa6ee5c1bf0cc326a)
 
 ## 📍 주요 기능
 ### 문제 출제 🗒️
@@ -23,7 +21,6 @@
 ### 문제 채점 💯
 * 내 결과 및 다른 사람 코드 확인
 * 채점 결과 검색
-
 
 ## 📍 기술적 도전
 민트초코팀이 가장 중요하게 생각하고 많은 시간을 투자한 서비스는 <u>**채점 서비스**</u>입니다. 
