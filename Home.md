@@ -37,6 +37,7 @@
 <img width="700" alt="moj기술스택" src="https://user-images.githubusercontent.com/26318372/203278223-a8a27733-8fa8-4b22-930f-324c7259a514.png">
 
 ## 📍 아키텍쳐
+<img width="700" alt="moj아키텍쳐" src="https://user-images.githubusercontent.com/63294532/205535429-8ae5f452-aec9-4a77-a8a2-3f210f2498d1.png">
 
 ## 📍 팀원
 J176 장효석|J138 이민규|J075 박민희|J067 노효주
