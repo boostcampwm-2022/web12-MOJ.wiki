@@ -39,6 +39,8 @@ _그렇다면 **누구나 알고리즘 문제를 출제하고 풀 수 있는 MOJ
 끊임없이 고민하고 여러 방법을 시도해보고 있으며 아래 문서에서 확인할 수 있습니다.
 
 - [PART1. API 통신으로 구현](https://dull-smelt-df1.notion.site/PART1-API-78473310aa9e46f98b2e705492e97b12)
+- [PART2. Redis Pub/Sub으로 구현](https://dull-smelt-df1.notion.site/PART2-Redis-Pub-Sub-89ae23f7c2d14556b4608421164f8ce6)
+- [채점 성능 측정](https://dull-smelt-df1.notion.site/09fa1208df60478b95c4e173fa6b7880)
 
 ## 📍 기술 스택
 
