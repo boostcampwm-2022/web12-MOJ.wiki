@@ -17,7 +17,7 @@
 - [week2](https://dull-smelt-df1.notion.site/2-1396698230924d83a298471178f0d9e5)
 - [week3](https://dull-smelt-df1.notion.site/3-41db8e3f85734b8885de0d5320d37ff2)
 - [week4](https://dull-smelt-df1.notion.site/4-7b702c79c204479fa7f1149da4d0458a)
-- week5
+- [week5](https://dull-smelt-df1.notion.site/5-1ec3782ccb2f401c8bcc246d161559e6)
 - week6
 
 ## ▶️ 진행 상황
@@ -26,7 +26,7 @@
 - [week2](https://dull-smelt-df1.notion.site/week2-57572704c73d4b6c852da2f4f7efc207)
 - [week3](https://dull-smelt-df1.notion.site/week3-849413e6d98c4fafad96abbb21f6fdf3)
 - [week4](https://dull-smelt-df1.notion.site/week4-25fdeb48a79b4564b279965411427da2)
-- week5
+- [week5](https://dull-smelt-df1.notion.site/week5-edc28dbca95f4f9988987d91d0c94ba5)
 - week6
 
 ## 🚀 공부 기록
@@ -41,6 +41,10 @@
 - [Docker에 대해 자세히 알아보자!](https://dull-smelt-df1.notion.site/Docker-8e54bb4e69e24f9f903b08ce1a26ef31)
 - [Docker CPU 제한 걸어보기(feat. 채점프로그램)](https://dull-smelt-df1.notion.site/Docker-CPU-c3734579a0064c87a69cbd3826019e19)
 - [[채점서비스] PART1. API 통신으로 구현](https://dull-smelt-df1.notion.site/PART1-API-78473310aa9e46f98b2e705492e97b12)
+- [[채점서비스] PART2. Redis Pub/Sub으로 구현](https://dull-smelt-df1.notion.site/PART2-Redis-Pub-Sub-89ae23f7c2d14556b4608421164f8ce6)
+- [[채점서비스] 채점 성능 측정](https://dull-smelt-df1.notion.site/09fa1208df60478b95c4e173fa6b7880)
+- [[채점프로그램] 채점 프로그램 작동 원리](https://dull-smelt-df1.notion.site/c7146f0dc58b4299bdd9ad4c5341f8e2)
+
 
 <details>
 <summary><h2>🏃🏻‍♂️ 주간 스프린트 계획</h2></summary>
@@ -58,7 +62,7 @@
 - [week2](https://dull-smelt-df1.notion.site/2-7c1d1454374d455e88cc71415e4ccd88)
 - [week3](https://dull-smelt-df1.notion.site/3-444b0670c23b4f6c98ea4fd8eae3eee7)
 - [week4](https://dull-smelt-df1.notion.site/4-20dbf76405b44c008c416bdcc8061e2e)
-- week5
+- [week5](https://dull-smelt-df1.notion.site/5-642b4ec7e0b0444fbba37d5f2abc88ca)
 - week6
 </details>
 
