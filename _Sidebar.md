@@ -52,8 +52,8 @@
 - [week2](https://github.com/boostcampwm-2022/web12-MOJ/wiki/2%EC%A3%BC%EC%B0%A8-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - [week3](https://github.com/boostcampwm-2022/web12-MOJ/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 - [week4](https://github.com/boostcampwm-2022/web12-MOJ/wiki/4%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
-- week5
-- week6
+- [week5](https://github.com/boostcampwm-2022/web12-MOJ/wiki/5%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
+- [week6](https://github.com/boostcampwm-2022/web12-MOJ/wiki/6%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 </details>
 
 <details>
