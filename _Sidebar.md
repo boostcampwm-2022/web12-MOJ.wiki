@@ -29,7 +29,7 @@
 - [week5](https://dull-smelt-df1.notion.site/week5-edc28dbca95f4f9988987d91d0c94ba5)
 - week6
 
-## 채점 서비스
+## 💯 채점 서비스
 - [[채점 서비스] 발전 과정 요약]()
 - [[채점 서비스] PART1. API 통신으로 구현](https://dull-smelt-df1.notion.site/PART1-API-78473310aa9e46f98b2e705492e97b12)
 - [[채점 서비스] PART2. Redis Pub/Sub으로 구현](https://dull-smelt-df1.notion.site/PART2-Redis-Pub-Sub-89ae23f7c2d14556b4608421164f8ce6)
