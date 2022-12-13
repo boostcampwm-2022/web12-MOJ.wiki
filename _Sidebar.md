@@ -29,6 +29,14 @@
 - [week5](https://dull-smelt-df1.notion.site/week5-edc28dbca95f4f9988987d91d0c94ba5)
 - week6
 
+## 채점 서비스
+- [[채점 서비스] 발전 과정 요약]()
+- [[채점 서비스] PART1. API 통신으로 구현](https://dull-smelt-df1.notion.site/PART1-API-78473310aa9e46f98b2e705492e97b12)
+- [[채점 서비스] PART2. Redis Pub/Sub으로 구현](https://dull-smelt-df1.notion.site/PART2-Redis-Pub-Sub-89ae23f7c2d14556b4608421164f8ce6)
+- [[채점 서비스] 채점 성능 측정](https://dull-smelt-df1.notion.site/09fa1208df60478b95c4e173fa6b7880)
+- [[채점 서비스] 실시간 채점 현황](https://dull-smelt-df1.notion.site/95d0bf2a71394124a82057f1a927f087)
+- [[채점 프로그램] 채점 프로그램 작동 원리](https://dull-smelt-df1.notion.site/c7146f0dc58b4299bdd9ad4c5341f8e2)
+
 ## 🚀 공부 기록
 - [Next 라우터와 Next API Routes](https://dull-smelt-df1.notion.site/Next-Next-API-Routes-83d3aab312e3457ea61ce72660e0f515)
 - [Github Action으로 build시 node버전 오류](https://dull-smelt-df1.notion.site/with-nvm-9637bb10100c4e998d2025da7ae9d366)
@@ -38,12 +46,11 @@
 - [MOJ의 HTTPS 적용기](https://dull-smelt-df1.notion.site/MOJ-HTTPS-512443d67d574e5788a4c379d0ac86d9)
 - [DB 성능 비교(PostgreSQL vs MySQL)](https://dull-smelt-df1.notion.site/PostgreSQL-vs-MySQL-e8737fe8f6154912be0fe804d47b75dc)
 - [스크롤 이슈 해결기](https://dull-smelt-df1.notion.site/94f50b8887be43de95fd49520cb163e8)
+- [DB 접근 권한 주기 & TypeORM으로 이미 존재하는 테이블 가져오기](https://dull-smelt-df1.notion.site/DB-TypeORM-cdce9a6c74e946afbe5131d869f83a73)
 - [Docker에 대해 자세히 알아보자!](https://dull-smelt-df1.notion.site/Docker-8e54bb4e69e24f9f903b08ce1a26ef31)
 - [Docker CPU 제한 걸어보기(feat. 채점프로그램)](https://dull-smelt-df1.notion.site/Docker-CPU-c3734579a0064c87a69cbd3826019e19)
-- [[채점서비스] PART1. API 통신으로 구현](https://dull-smelt-df1.notion.site/PART1-API-78473310aa9e46f98b2e705492e97b12)
-- [[채점서비스] PART2. Redis Pub/Sub으로 구현](https://dull-smelt-df1.notion.site/PART2-Redis-Pub-Sub-89ae23f7c2d14556b4608421164f8ce6)
-- [[채점서비스] 채점 성능 측정](https://dull-smelt-df1.notion.site/09fa1208df60478b95c4e173fa6b7880)
-- [[채점프로그램] 채점 프로그램 작동 원리](https://dull-smelt-df1.notion.site/c7146f0dc58b4299bdd9ad4c5341f8e2)
+- [Redis 메시지 큐 톺아보기](https://dull-smelt-df1.notion.site/Redis-1005026c3bae40b9be7fc70c619041e2)
+- [CI 추가하기](https://dull-smelt-df1.notion.site/CI-26aae3841e424c038a944b326c0c8617)
 
 
 <details>
