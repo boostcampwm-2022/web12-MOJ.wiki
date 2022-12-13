@@ -16,7 +16,6 @@ _그렇다면 **누구나 알고리즘 문제를 출제하고 풀 수 있는 MOJ
 ### 문제 채점 💯
 
 - 내 결과 및 다른 사람 코드 확인
-- 채점 결과 검색
 
 ### 문제 출제 🗒️
 
@@ -38,9 +37,12 @@ _그렇다면 **누구나 알고리즘 문제를 출제하고 풀 수 있는 MOJ
 
 끊임없이 고민하고 여러 방법을 시도해보고 있으며 아래 문서에서 확인할 수 있습니다.
 
+- [채점 서비스 발전 과정 요약](https://dull-smelt-df1.notion.site/6869a83fb5644124838e7923558e4e92)
 - [PART1. API 통신으로 구현](https://dull-smelt-df1.notion.site/PART1-API-78473310aa9e46f98b2e705492e97b12)
-- [PART2. Redis Pub/Sub으로 구현](https://dull-smelt-df1.notion.site/PART2-Redis-Pub-Sub-89ae23f7c2d14556b4608421164f8ce6)
+- [PART2. Redis 메시지 큐를 이용한 구현](https://dull-smelt-df1.notion.site/PART2-Redis-89ae23f7c2d14556b4608421164f8ce6)
 - [채점 성능 측정](https://dull-smelt-df1.notion.site/09fa1208df60478b95c4e173fa6b7880)
+- [실시간 채점 현황](https://dull-smelt-df1.notion.site/95d0bf2a71394124a82057f1a927f087)
+- [채점 프로그램 작동 원리](https://dull-smelt-df1.notion.site/c7146f0dc58b4299bdd9ad4c5341f8e2)
 
 ## 📍 기술 스택
 
@@ -49,12 +51,12 @@ _그렇다면 **누구나 알고리즘 문제를 출제하고 풀 수 있는 MOJ
 ## 📍 아키텍쳐
 
 <img width="700" alt="moj아키텍쳐" src="https://user-images.githubusercontent.com/63294532/205535429-8ae5f452-aec9-4a77-a8a2-3f210f2498d1.png">
+<img width="700" alt="채점 모델 아키텍처" src="https://user-images.githubusercontent.com/63294532/207267704-447fabc8-ba02-465c-946b-b4b85246f8b6.png">
 
 ## 📍 팀원
 
 |                                                           J067 노효주                                                            |                                                           J075 박민희                                                           |                                                          J138 이민규                                                          |                                                          J176 장효석                                                          |
 | :------------------------------------------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------: |
-| <img src="https://user-images.githubusercontent.com/63294532/201111316-e753df6c-7d2a-4b43-ade7-3f2b15dde734.jpeg" width="250" /> | <img src="https://user-images.githubusercontent.com/26318372/205549645-90e96784-43e1-4e21-8312-66860a7ea4a7.jpg" width="250" /> | <img src="https://user-images.githubusercontent.com/39158895/201261554-a4eac145-ec27-4d8c-bbfb-e51ecc33612b.png" width="250"> | <img src="https://user-images.githubusercontent.com/63294532/205550657-13fac022-3da4-4cb4-871f-45d9fac5c1c3.png" width="250"> |
-|`#끊임없는왜` `#문서정리마법사` <br> `#초대퇴근요정` `리더십_담당`|`#의사결정_신호등` `#퇴근요정` <br> `#노션메모왕` `감사합니다봇`|`#예외처리장인` `#장비에_진심` <br> `#우리팀_보안_전문가`|`#능력자막내` `#알고리즘_마스터` <br> `#효석이는_아직_부끄러워` <br> `#온실속화초`
+| <img src="https://user-images.githubusercontent.com/63294532/201111316-e753df6c-7d2a-4b43-ade7-3f2b15dde734.jpeg" width="200" /> | <img src="https://user-images.githubusercontent.com/26318372/205549645-90e96784-43e1-4e21-8312-66860a7ea4a7.jpg" width="200" /> | <img src="https://user-images.githubusercontent.com/39158895/201261554-a4eac145-ec27-4d8c-bbfb-e51ecc33612b.png" width="200"> | <img src="https://user-images.githubusercontent.com/63294532/205550657-13fac022-3da4-4cb4-871f-45d9fac5c1c3.png" width="200"> |
 |                                                        1114nhj@naver.com                                                         |                                                        qag331@naver.com                                                         |                                                     dolphinlmg@naver.com                                                      |                                                     janghs0604@naver.com                                                      |
 |                                             [joo-prog](https://github.com/joo-prog)                                              |                                            [Minhee331](https://github.com/Minhee331)                                            |                                          [dolphinlmg](https://github.com/dolphinlmg)                                          |                                         [hyoseok0604](https://github.com/hyoseok0604)                                         |
