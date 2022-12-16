@@ -18,7 +18,7 @@
 - [week3](https://dull-smelt-df1.notion.site/3-41db8e3f85734b8885de0d5320d37ff2)
 - [week4](https://dull-smelt-df1.notion.site/4-7b702c79c204479fa7f1149da4d0458a)
 - [week5](https://dull-smelt-df1.notion.site/5-1ec3782ccb2f401c8bcc246d161559e6)
-- week6
+- [week6](https://dull-smelt-df1.notion.site/6-51973d06b004421997a9ac5c4a11fbb3)
 
 ## ▶️ 진행 상황
 
@@ -27,10 +27,10 @@
 - [week3](https://dull-smelt-df1.notion.site/week3-849413e6d98c4fafad96abbb21f6fdf3)
 - [week4](https://dull-smelt-df1.notion.site/week4-25fdeb48a79b4564b279965411427da2)
 - [week5](https://dull-smelt-df1.notion.site/week5-edc28dbca95f4f9988987d91d0c94ba5)
-- week6
+- [week6](https://dull-smelt-df1.notion.site/week6-253ab12fc3ca4c61a3b1023ae6a51aa3)
 
 ## 💯 채점 서비스
-- [[채점 서비스] 발전 과정 요약]()
+- [[채점 서비스] 발전 과정 요약](https://dull-smelt-df1.notion.site/6869a83fb5644124838e7923558e4e92)
 - [[채점 서비스] PART1. API 통신으로 구현](https://dull-smelt-df1.notion.site/PART1-API-78473310aa9e46f98b2e705492e97b12)
 - [[채점 서비스] PART2. Redis Pub/Sub으로 구현](https://dull-smelt-df1.notion.site/PART2-Redis-Pub-Sub-89ae23f7c2d14556b4608421164f8ce6)
 - [[채점 서비스] 채점 성능 측정](https://dull-smelt-df1.notion.site/09fa1208df60478b95c4e173fa6b7880)
@@ -70,7 +70,7 @@
 - [week3](https://dull-smelt-df1.notion.site/3-444b0670c23b4f6c98ea4fd8eae3eee7)
 - [week4](https://dull-smelt-df1.notion.site/4-20dbf76405b44c008c416bdcc8061e2e)
 - [week5](https://dull-smelt-df1.notion.site/5-642b4ec7e0b0444fbba37d5f2abc88ca)
-- week6
+- [week6](https://dull-smelt-df1.notion.site/6-353fe86322834a1fa72d86f4183c2643)
 </details>
 
 <details>
