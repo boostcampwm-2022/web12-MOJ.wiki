@@ -81,6 +81,6 @@
 - [3주차 데모](https://dull-smelt-df1.notion.site/3-08098f50031e4f7b955a0c4811c71dc0)
 - [4주차 데모](https://dull-smelt-df1.notion.site/4-a0a952a5bba54c9580dfaa108ba530de)
 - [5주차 데모](https://dull-smelt-df1.notion.site/5-77d6baa7272b4f5b8f375e39e5f01133)
-- 6주차 최종
+- [6주차 최종(영상)](https://youtu.be/HoA-ABUe_i0)
 
 </details>
